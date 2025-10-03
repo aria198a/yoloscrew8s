@@ -1,0 +1,5 @@
+path: D:/screwdataset/screw_hole_yolo_det
+train: images/train
+val: images/val
+test: images/test
+names: [hole]
